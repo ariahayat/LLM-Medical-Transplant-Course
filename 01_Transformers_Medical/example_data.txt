@@ -1,0 +1,112 @@
+Patient ID: TX084
+Age: 32
+Sex: Female
+Clinical Summary:
+Renal allograft function is worsening: creatinine 3.18 mg/dL and urine output 320 mL/day. Immunologic work-up shows DSA strongly positive.
+
+Biopsy Report:
+Biopsy shows marked capillary inflammation, moderate vascular injury, and C4d staining that is diffusely positive. Tubulitis is mild.
+
+Assessment:
+Clinical and pathological features suggest antibody-mediated rejection.
+Label: antibody_mediated_rejection
+------------------------------------------------------------
+
+Patient ID: TX054
+Age: 49
+Sex: Female
+Clinical Summary:
+Post-transplant course is complicated by rising creatinine (2.07 mg/dL) and reduced urine output (333 mL/day). No clear infectious source is identified.
+
+Biopsy Report:
+Tissue sections show marked cellular infiltrates, moderate tubulitis, and mild vascular change. C4d remains negative.
+
+Assessment:
+Clinical and biopsy features support acute cellular rejection.
+Label: acute_cellular_rejection
+------------------------------------------------------------
+
+Patient ID: TX071
+Age: 59
+Sex: Female
+Clinical Summary:
+Renal allograft function is worsening: creatinine 4.11 mg/dL and urine output 932 mL/day. Immunologic work-up shows DSA present.
+
+Biopsy Report:
+Biopsy shows marked capillary inflammation, present vascular injury, and C4d staining that is positive. Tubulitis is moderate.
+
+Assessment:
+Pattern is suspicious for antibody-mediated rejection.
+Label: antibody_mediated_rejection
+------------------------------------------------------------
+
+Patient ID: TX046
+Age: 54
+Sex: Male
+Clinical Summary:
+Patient is on day 23 after kidney transplant with rising creatinine to 2.04 mg/dL and declining urine output to 1135 mL/day. Mild graft tenderness is reported.
+
+Biopsy Report:
+Tissue sections show mild cellular infiltrates, moderate tubulitis, and none vascular change. C4d remains negative.
+
+Assessment:
+Clinical and biopsy features support acute cellular rejection.
+Label: acute_cellular_rejection
+------------------------------------------------------------
+
+Patient ID: TX045
+Age: 36
+Sex: Male
+Clinical Summary:
+Patient is on day 36 after kidney transplant with rising creatinine to 4.16 mg/dL and declining urine output to 1158 mL/day. Mild graft tenderness is reported.
+
+Biopsy Report:
+Histology reveals moderate mononuclear infiltrates and moderate tubulitis. Arterial change is mild; C4d is negative.
+
+Assessment:
+Overall pattern is compatible with early T-cell mediated rejection.
+Label: acute_cellular_rejection
+------------------------------------------------------------
+
+Patient ID: TX040
+Age: 40
+Sex: Female
+Clinical Summary:
+Patient is on post-transplant day 86. Serum creatinine is stable at 1.32 mg/dL with urine output around 1513 mL/day. No fever and no major clinical concern.
+
+Biopsy Report:
+Biopsy demonstrates minimal interstitial inflammation, minimal tubulitis, and none vascular involvement. C4d staining is negative.
+
+Assessment:
+Findings are consistent with healthy graft function.
+Label: no_rejection
+------------------------------------------------------------
+
+Patient ID: TX023
+Age: 40
+Sex: Female
+Clinical Summary:
+Follow-up review shows stable kidney graft function. Creatinine remains 0.98 mg/dL and daily urine output is 1797 mL. The patient is clinically well.
+
+Biopsy Report:
+Histology shows preserved architecture with mild inflammation. Tubulitis is minimal; vascular changes are none. C4d is negative.
+
+Assessment:
+Stable graft function. No evidence of rejection.
+Label: no_rejection
+------------------------------------------------------------
+
+Patient ID: TX081
+Age: 39
+Sex: Male
+Clinical Summary:
+Graft dysfunction is noted with creatinine 2.42 mg/dL. Donor-specific antibodies are present, raising concern for humoral injury.
+
+Biopsy Report:
+Biopsy shows moderate capillary inflammation, moderate vascular injury, and C4d staining that is focal positive. Tubulitis is moderate.
+
+Assessment:
+Findings support active antibody-mediated rejection.
+Label: antibody_mediated_rejection
+------------------------------------------------------------
+
